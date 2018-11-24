@@ -2,6 +2,8 @@
 > Anderson Tavares
 #### Fonte: http://vision.ime.usp.br/~acmt/hakyll/posts/2014-03-07-linear-algebra.html
 
+![Algebra](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCIS3gFlsQD61CIpATTKu1txiGC603YwjZ0zQAgQb65KN6VP26)
+***
 * **Conteúdo**
     * Fundamentos
        * Sistemas de _Coordenadas Cartesiano_
